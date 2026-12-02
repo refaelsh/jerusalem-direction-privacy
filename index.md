@@ -3,19 +3,19 @@
 **App:** Jerusalem Direction (Android package `com.dev.jerusalemdirection`)
 **Publisher:** Refael Sheinker
 **Contact:** refaelsh@gmail.com
-**Effective date:** 28 November 2026
+**Effective date:** 2 December 2026
 
 This policy explains what Jerusalem Direction does with information on your device, and what Google may receive when the app shows a map or ads.
 
 ## What the app does
 
-Jerusalem Direction points toward the Temple Mount. It uses your device’s location and compass to show the direction and the distance from where you are. When a map is available, a compass overlay is shown on a Google Map. If the map is not available, a compass dial is shown instead. The app also shows a banner ad.
+Jerusalem Direction points toward the Holy of Holies. It uses your device’s location and compass to show the direction from where you are. After you allow location, the screen is a north-up Google Map with a heading wedge. The app may also show a banner ad.
 
 The app does not require an account. The developer does not run a server for this app and does not receive your location, compass readings, or other information from the app.
 
 ## Location
 
-The app asks for precise and approximate location permission so it can calculate the direction and the distance to the Temple Mount, and so it can show your position on the map when a map is shown. The permission screen explains this use.
+The app asks for precise and approximate location permission so it can calculate the direction to the Holy of Holies, and so it can show your position on the map. The permission screen explains this use.
 
 That calculation is done on the device. The app does not send your location to a server of the developer’s, and it does not store your location in a file or in app settings. Location updates run only while the app is on screen. If you refuse location permission, the compass cannot work.
 
@@ -23,7 +23,7 @@ When a map is shown, the Google Maps SDK requests map tiles from Google for the 
 
 ## Compass and sensors
 
-The app reads the device compass and related sensors (the rotation vector, or the accelerometer and magnetometer) to know which way the phone is facing. Those readings are used only on the device, to turn the compass overlay or the dial and to show when you are facing the Temple Mount. The developer does not receive them.
+The app reads the device compass and related sensors (the rotation vector, or the accelerometer and magnetometer) to know which way the phone is facing. Those readings are used only on the device, to turn the heading wedge on the map and to change its color when you are facing the Holy of Holies. The developer does not receive them.
 
 ## Information that stays on your device
 
@@ -115,19 +115,19 @@ refaelsh@gmail.com
 
 **תאריך כניסה לתוקף:**
 
-28 November 2026
+2 בדצמבר 2026
 
 מדיניות זו מסבירה מה האפליקציה כיוון ירושלים עושה עם מידע במכשיר שלכם, ומה גוגל עשויה לקבל כשמוצגת מפה או מודעה.
 
 ## מה האפליקציה עושה
 
-כיוון ירושלים מצביע אל הר הבית. היא משתמשת במיקום של המכשיר ובמצפן כדי להראות את הכיוון ואת המרחק מהמקום שלכם. כשיש מפה, מצפן מוצג עליה כשכבה. אם אין מפה, מוצג מצפן חוגה. האפליקציה גם מציגה מודעת באנר.
+כיוון ירושלים מצביע אל קודש הקודשים. היא משתמשת במיקום של המכשיר ובמצפן כדי להראות את הכיוון מהמקום שלכם. אחרי אישור המיקום, המסך הוא מפה של גוגל שמצפון למעלה, עם יתד כיוון. האפליקציה עשויה גם להציג מודעת באנר.
 
 אין צורך בחשבון. למפתח אין שרת לאפליקציה הזו, והוא אינו מקבל את המיקום שלכם, את קריאות המצפן, או מידע אחר מהאפליקציה.
 
 ## מיקום
 
-האפליקציה מבקשת הרשאת מיקום מדויק ומשוער כדי לחשב את הכיוון ואת המרחק אל הר הבית, וכדי להציג את המיקום שלכם על המפה כשמוצגת מפה. מסך ההרשאה מסביר את השימוש הזה.
+האפליקציה מבקשת הרשאת מיקום מדויק ומשוער כדי לחשב את הכיוון אל קודש הקודשים, וכדי להציג את המיקום שלכם על המפה. מסך ההרשאה מסביר את השימוש הזה.
 
 החישוב הזה נעשה במכשיר. האפליקציה אינה שולחת את המיקום שלכם לשרת של המפתח, ואינה שומרת את המיקום בקובץ או בהגדרות. עדכוני מיקום פועלים רק כשהאפליקציה מוצגת על המסך. אם תסרבו להרשאת המיקום, המצפן לא יוכל לעבוד.
 
@@ -135,7 +135,7 @@ refaelsh@gmail.com
 
 ## מצפן וחיישנים
 
-האפליקציה קוראת את המצפן של המכשיר וחיישנים קשורים (וקטור הסיבוב, או את מד התאוצה ואת המד המגנטי) כדי לדעת לאן הטלפון פונה. הקריאות האלה משמשות רק במכשיר, כדי לסובב את שכבת המצפן או את החוגה ולהראות מתי אתם פונים אל הר הבית. המפתח אינו מקבל אותן.
+האפליקציה קוראת את המצפן של המכשיר וחיישנים קשורים (וקטור הסיבוב, או את מד התאוצה ואת המד המגנטי) כדי לדעת לאן הטלפון פונה. הקריאות האלה משמשות רק במכשיר, כדי לסובב את יתד הכיוון על המפה ולשנות את צבעה כשאתם פונים אל קודש הקודשים. המפתח אינו מקבל אותן.
 
 ## מידע שנשאר במכשיר
 
