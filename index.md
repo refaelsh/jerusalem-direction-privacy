@@ -3,7 +3,7 @@
 **App:** Jerusalem Direction (Android package `com.dev.jerusalemdirection`)
 **Publisher:** Refael Sheinker
 **Contact:** refaelsh@gmail.com
-**Effective date:** 2 December 2026
+**Effective date:** 3 December 2026
 
 This policy explains what Jerusalem Direction does with information on your device, and what Google may receive when the app shows a map or ads.
 
@@ -75,15 +75,46 @@ The app is not directed at children under 13.
 
 The developer does not sell personal information.
 
-## Requests about your information
+## How to request deletion of your data
 
-The developer does not keep a copy of your location or other app information on a server. Uninstalling the app removes the app and its local data from your device.
+This section is for **Jerusalem Direction: Compass**, published on Google Play by **Refael Sheinker**. The Android package is `com.dev.jerusalemdirection`. The app does not use an account, and the developer does not run a server for this app. The developer holds no account data and no server data about you.
 
-For a request about information Google may have collected through maps or ads, you can use Google’s privacy tools, or email:
+**How to request deletion**
+
+1. To remove the app and its local data from your device, uninstall Jerusalem Direction: Compass, or clear the app’s storage in Android settings. Either step removes the app’s local data from that device. Android backup is turned off for this app, so this data is not included in a device backup.
+2. To ask the developer to confirm that he holds no account or server data about you, email:
 
 refaelsh@gmail.com
 
-The developer will help where he can and will confirm if he holds no data about you.
+Please use this subject line:
+
+Jerusalem Direction: data deletion request
+
+You can send this email even if you have already uninstalled the app. The developer will confirm that he holds no account or server data about you. He cannot delete information that is held only by Google.
+
+**What is deleted, and what is kept**
+
+- **Local data on your device.** The app’s own code does not save your location, heading, or path setting (great circle or rhumb line) to a file or to app preferences. The path setting is kept only in memory while the app is running, and is not written to storage. Google’s Maps, ads, and consent software in the app may keep their own files in the app’s storage on your device, such as a consent choice. Uninstalling the app or clearing its storage removes that local data from the device. The developer does not keep a copy of it.
+- **Information Google may receive through maps and ads.** When a map or an ad is shown, Google may receive information described in the section "Information Google may receive" above, such as your IP address, device identifiers including the advertising ID, and diagnostic information. The developer does not receive this data and cannot delete it from Google’s systems. How long Google keeps that information is described in Google’s own policies, not by this app:
+
+https://policies.google.com/privacy
+
+https://policies.google.com/technologies/ads
+
+https://policies.google.com/technologies/partner-sites
+
+**How to use Google’s tools**
+
+- You can reset or delete your advertising ID in your device’s advertising or Google settings. Google’s help page for the advertising ID is here:
+
+https://support.google.com/googleplay/answer/3405269
+
+Resetting or deleting the advertising ID does not always stop ads, but it can limit the use of that identifier.
+- You can review and change your ad settings in Google’s My Ad Center:
+
+https://myadcenter.google.com
+- Where a consent message is required, a Privacy options control in the app’s menu reopens it, so you can change your consent.
+- For a request about information Google may have collected through maps or ads, you can also use the tools in Google’s privacy policy and partner-sites page linked above, or email the developer at the address in this section. The developer will help where he can and will confirm if he holds no data about you.
 
 ## Changes
 
@@ -115,7 +146,7 @@ refaelsh@gmail.com
 
 **תאריך כניסה לתוקף:**
 
-2 בדצמבר 2026
+3 בדצמבר 2026
 
 מדיניות זו מסבירה מה האפליקציה כיוון ירושלים עושה עם מידע במכשיר שלכם, ומה גוגל עשויה לקבל כשמוצגת מפה או מודעה.
 
@@ -191,15 +222,56 @@ https://policies.google.com/technologies/ads
 
 המפתח אינו מוכר מידע אישי.
 
-## בקשות לגבי המידע שלכם
+## איך לבקש מחיקת המידע שלכם
 
-המפתח אינו שומר אצלו עותק של המיקום שלכם או של מידע אחר מהאפליקציה על שרת. הסרת האפליקציה מוחקת אותה ואת הנתונים המקומיים שלה מהמכשיר.
+הפרק הזה מתייחס לאפליקציה **כיוון ירושלים: מצפן**, שמפורסמת בחנות האפליקציות של גוגל על ידי המפתח:
 
-לבקשה לגבי מידע שגוגל עשויה לאסוף דרך מפות או מודעות, אפשר להשתמש בכלי הפרטיות של גוגל, או לשלוח דוא״ל אל:
+Refael Sheinker
+
+חבילת אנדרואיד:
+
+`com.dev.jerusalemdirection`
+
+אין באפליקציה חשבון משתמש, ולמפתח אין שרת לאפליקציה הזו. המפתח אינו מחזיק אצלו נתוני חשבון או נתונים על שרת עליכם.
+
+**איך לבקש מחיקה**
+
+1. כדי להסיר את האפליקציה ואת הנתונים המקומיים שלה מהמכשיר, הסירו את כיוון ירושלים: מצפן, או נקו את האחסון של האפליקציה בהגדרות אנדרואיד. כל אחת מהפעולות האלה מוחקת את הנתונים המקומיים של האפליקציה מאותו מכשיר. גיבוי אנדרואיד כבוי באפליקציה הזו, ולכן הנתונים האלה אינם נכללים בגיבוי המכשיר.
+2. כדי לבקש מהמפתח לאשר שאין בידיו נתוני חשבון או נתונים על שרת עליכם, שלחו דוא״ל אל:
 
 refaelsh@gmail.com
 
-המפתח יעזור במה שהוא יכול, ויאשר אם אין בידיו מידע עליכם.
+בנושא כתבו:
+
+כיוון ירושלים: בקשה למחיקת מידע
+
+אפשר לשלוח את הדוא״ל גם אחרי שהסרתם את האפליקציה. המפתח יאשר שאין בידיו נתוני חשבון או נתונים על שרת עליכם. הוא אינו יכול למחוק מידע שנמצא רק אצל גוגל.
+
+**מה נמחק ומה נשמר**
+
+- **נתונים מקומיים במכשיר.** הקוד של האפליקציה עצמה אינו שומר את המיקום, את הכיוון או את סוג המסלול (מעגל גדול או קו רומב) בקובץ או בהעדפות של האפליקציה. בחירת המסלול נשמרת רק בזיכרון בזמן שהאפליקציה פועלת, ואינה נכתבת לאחסון. ערכות הפיתוח של מפות, מודעות והסכמה של גוגל באפליקציה עשויות לשמור קבצים משלהן באחסון המקומי של האפליקציה במכשיר, למשל בחירת הסכמה. הסרת האפליקציה או ניקוי האחסון שלה מוחקים את הנתונים המקומיים האלה מהמכשיר. המפתח אינו שומר אצלו עותק שלהם.
+- **מידע שגוגל עשויה לקבל דרך מפות ומודעות.** כשמוצגת מפה או מודעה, גוגל עשויה לקבל מידע שמתואר בפרק "מידע שגוגל עשויה לקבל" למעלה, למשל כתובת הרשת שלכם, מזהי מכשיר כולל מזהה הפרסום, ומידע אבחוני. המפתח אינו מקבל את הנתונים האלה ואינו יכול למחוק אותם ממערכות של גוגל. משך השמירה של המידע הזה מתואר במדיניות של גוגל, לא באפליקציה הזו:
+
+https://policies.google.com/privacy
+
+https://policies.google.com/technologies/ads
+
+https://policies.google.com/technologies/partner-sites
+
+**איך להשתמש בכלים של גוגל**
+
+- אפשר לאפס או למחוק את מזהה הפרסום בהגדרות הפרסום או בהגדרות גוגל במכשיר. דף העזרה של גוגל בנושא מזהה הפרסום נמצא כאן:
+
+https://support.google.com/googleplay/answer/3405269
+
+איפוס או מחיקה של מזהה הפרסום לא תמיד יעצרו מודעות, אבל יכולים להגביל את השימוש במזהה הזה.
+- אפשר לעיין בהגדרות הפרסום שלכם ולשנות אותן במרכז המודעות של גוגל, בשמו באנגלית:
+
+My Ad Center
+
+https://myadcenter.google.com
+- במקום שנדרשת הודעת הסכמה, פקד "אפשרויות פרטיות" בתפריט האפליקציה פותח אותה שוב, כדי שתוכלו לשנות את ההסכמה.
+- לבקשה לגבי מידע שגוגל עשויה לאסוף דרך מפות או מודעות, אפשר גם להשתמש בכלים שבמדיניות הפרטיות של גוגל ובדף השותפים המקושרים למעלה, או לשלוח דוא״ל למפתח לכתובת שבפרק הזה. המפתח יעזור במה שהוא יכול, ויאשר אם אין בידיו מידע עליכם.
 
 ## שינויים
 
