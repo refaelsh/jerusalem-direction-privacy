@@ -3,7 +3,7 @@
 **App:** Jerusalem Direction (Android package `com.dev.jerusalemdirection`)
 **Publisher:** Refael Sheinker
 **Contact:** refaelsh@gmail.com
-**Effective date:** 3 December 2026
+**Effective date:** 31 December 2026
 
 This policy explains what Jerusalem Direction does with information on your device, and what Google may receive when the app shows a map or ads.
 
@@ -41,7 +41,6 @@ The app uses Google services to show a map and to show ads. Those services are p
 - device and request information (for example, device model and operating system)
 - crash and diagnostic information about the SDK
 - a Maps SDK identifier
-- map interactions such as pan and zoom, because the app uses the map camera
 
 Google’s disclosure for the Maps SDK is here:
 
@@ -146,7 +145,7 @@ refaelsh@gmail.com
 
 **תאריך כניסה לתוקף:**
 
-3 בדצמבר 2026
+31 בדצמבר 2026
 
 מדיניות זו מסבירה מה האפליקציה כיוון ירושלים עושה עם מידע במכשיר שלכם, ומה גוגל עשויה לקבל כשמוצגת מפה או מודעה.
 
@@ -184,7 +183,6 @@ refaelsh@gmail.com
 - מידע על המכשיר ועל הבקשה (למשל דגם המכשיר ומערכת ההפעלה)
 - מידע על קריסות ועל אבחון של ערכת הפיתוח
 - מזהה של ערכת הפיתוח של המפות
-- פעולות על המפה כמו גרירה ושינוי קנה מידה, כי האפליקציה משתמשת במצלמת המפה
 
 הגילוי של גוגל לגבי ערכת הפיתוח של המפות נמצא כאן:
 
