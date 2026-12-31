@@ -19,6 +19,10 @@ The app asks for precise and approximate location permission so it can calculate
 
 That calculation is done on the device. The app does not send your location to a server of the developer’s, and it does not store your location in a file or in app settings. Location updates run only while the app is on screen. If you refuse location permission, the compass cannot work.
 
+While the app is open, the Google Maps SDK receives the device’s precise position. The app uses that position to show your location dot on the map and to draw the line to the Holy of Holies. Google’s privacy policy is here:
+
+https://policies.google.com/privacy
+
 When a map is shown, the Google Maps SDK requests map tiles from Google for the area shown on the map. Those requests go to Google and include information described in the section "Information Google may receive" below, such as your IP address.
 
 ## Compass and sensors
@@ -160,6 +164,10 @@ refaelsh@gmail.com
 האפליקציה מבקשת הרשאת מיקום מדויק ומשוער כדי לחשב את הכיוון אל קודש הקודשים, וכדי להציג את המיקום שלכם על המפה. מסך ההרשאה מסביר את השימוש הזה.
 
 החישוב הזה נעשה במכשיר. האפליקציה אינה שולחת את המיקום שלכם לשרת של המפתח, ואינה שומרת את המיקום בקובץ או בהגדרות. עדכוני מיקום פועלים רק כשהאפליקציה מוצגת על המסך. אם תסרבו להרשאת המיקום, המצפן לא יוכל לעבוד.
+
+כשהאפליקציה פתוחה, ערכת הפיתוח של מפות גוגל מקבלת את המיקום המדויק של המכשיר. האפליקציה משתמשת במיקום הזה כדי להציג את נקודת המיקום שלכם על המפה ולשרטט את הקו אל קודש הקודשים. מדיניות הפרטיות של גוגל נמצאת כאן:
+
+https://policies.google.com/privacy
 
 כשמוצגת מפה, ערכת הפיתוח של מפות גוגל מבקשת אריחי מפה מגוגל עבור האזור שמוצג על המפה. הבקשות האלה מגיעות לגוגל וכוללות מידע שמתואר בפרק "מידע שגוגל עשויה לקבל" למטה, למשל כתובת הרשת שלכם.
 
